@@ -1,0 +1,65 @@
+/* Reset básico e centralização: Prepara o terreno para o layout */
+body {
+    /* VIEWPORT UNITS: 100vh e 100vw garantem que o fundo escuro 
+       preencha 100% da altura e largura da janela do navegador. */
+    height: 100vh; 
+    width: 100vw;
+    
+    /* FLEXBOX: Sistema de alinhamento moderno.
+       - flex-direction column: Empilha os elementos (H1, Canvas, P) um abaixo do outro.
+       - justify/align center: Coloca todo o bloco de conteúdo no centro exato da tela. */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    /* IDENTIDADE VISUAL:
+       - background-color: #1a1a1a: Cinza muito escuro (quase preto), 
+         ideal para reduzir a fadiga visual e dar destaque às cores vibrantes.
+       - color: #519548: O "Verde Matrix" clássico, excelente para o estilo retrô.
+       - font-family: 'Courier New': Fonte monoespaçada que simula terminais de código. */
+    background-color: #1a1a1a; 
+    color: #519548; 
+    font-family: 'Courier New', Courier, monospace;
+    
+    /* Remove margens padrão do navegador que podem criar barras de rolagem indesejadas */
+    margin: 0;
+}
+
+/* Título do Jogo */
+h1 {
+    margin-bottom: 20px; /* Espaçamento entre o título e o Canvas */
+    
+    /* EFEITO DE PROFUNDIDADE:
+       - text-shadow: Cria um contorno preto atrás do texto, 
+         dando um aspecto de "relevo" no título. */
+    text-shadow: 2px 2px #000; 
+}
+
+/* Estilização do Canvas (O Tabuleiro do Jogo) */
+#snake {
+    /* EFEITO DE MONITOR:
+       - border: 5px solid #333: Cria uma moldura espessa que simula 
+         a carcaça de um monitor CRT antigo. */
+    border: 5px solid #333; 
+    
+    /* EFEITO DE GLOW (Brilho):
+       - box-shadow: Cria um brilho suave de 30px ao redor do jogo, 
+         fazendo com que ele pareça uma tela iluminada. */
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.5); 
+    
+    /* Cor interna do tabuleiro (Azul Marinho profundo) */
+    background-color: #03001c; 
+}
+
+/* Instruções de Jogo */
+p {
+    margin-top: 15px; /* Afasta o texto do rodapé do tabuleiro */
+    color: #888;      /* Cor cinza suave para não roubar a atenção do jogo */
+    font-size: 0.9rem;
+}
+
+canvas {
+    border: 5px solid #333; /* Cria uma moldura para o jogo */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2); /* Dá profundidade */
+}
